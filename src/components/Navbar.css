@@ -1,54 +1,48 @@
 
+/* MAIN HEADER */
+
 .foodie-header {
+  width: 100%;
+  background: #ffffff;
   position: sticky;
   top: 0;
   z-index: 1000;
-  width: 100%;
-  background: #fff;
-  box-shadow: 0 3px 18px rgba(24, 31, 40, 0.09);
-  font-family: Arial, Helvetica, sans-serif;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
 }
 
 .foodie-header-main {
-  width: min(100% - 40px, 1440px);
-  min-height: 86px;
-  margin: 0 auto;
+  max-width: 1400px;
+  margin: auto;
+  padding: 14px 4%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 25px;
 }
+
+/* LOGO */
 
 .foodie-brand {
   display: flex;
   align-items: center;
   gap: 10px;
-  flex-shrink: 0;
   text-decoration: none;
+  flex-shrink: 0;
 }
 
 .foodie-logo-icon {
-  display: grid;
-  place-items: center;
-  width: 52px;
-  height: 52px;
-  border-radius: 15px;
-  background: #fff0e4;
-  font-size: 30px;
+  font-size: 38px;
 }
 
 .foodie-brand-text {
   display: flex;
   flex-direction: column;
-  gap: 5px;
 }
 
 .foodie-brand-text strong {
-  color: #202832;
-  font-size: 24px;
+  font-size: 25px;
   font-weight: 800;
-  letter-spacing: -0.8px;
-  white-space: nowrap;
+  color: #292929;
 }
 
 .foodie-brand-text strong span {
@@ -56,143 +50,238 @@
 }
 
 .foodie-brand-text small {
-  color: #68717c;
-  font-size: 10px;
-  letter-spacing: 0.3px;
-  white-space: nowrap;
+  font-size: 11px;
+  color: #777;
 }
+
+/* SEARCH */
 
 .foodie-search {
   display: flex;
   align-items: center;
-  gap: 10px;
   flex: 1;
-  max-width: 510px;
-  min-width: 180px;
-  height: 46px;
-  padding: 4px 5px 4px 14px;
-  background: #f6f7f8;
-  border: 1px solid #e6e8eb;
-  border-radius: 12px;
+  max-width: 500px;
+  height: 43px;
+  background: #f5f5f5;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
 }
 
 .foodie-search > span {
-  color: #69717c;
-  font-size: 25px;
+  padding-left: 14px;
+  font-size: 23px;
+  color: #777;
 }
 
 .foodie-search input {
   flex: 1;
   min-width: 0;
-  border: 0;
-  outline: 0;
+  border: none;
+  outline: none;
   background: transparent;
-  color: #202832;
-  font-size: 13px;
+  padding: 10px;
+  font-size: 14px;
 }
 
 .foodie-search button {
-  height: 36px;
-  padding: 0 14px;
-  border: 0;
-  border-radius: 8px;
+  height: 100%;
+  padding: 0 18px;
+  border: none;
   background: #f47b20;
-  color: #fff;
-  font-weight: 700;
+  color: white;
+  font-weight: 600;
   cursor: pointer;
 }
 
-.foodie-search button:hover,
-.foodie-login:hover {
-  background: #d9610b;
+.foodie-search button:hover {
+  background: #d85f0d;
 }
+
+/* MAIN NAVIGATION */
 
 .foodie-header-actions {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: 15px;
+  gap: 12px;
 }
+
+/* HOME, WISHLIST AND CART */
 
 .foodie-action {
-  display: flex;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 5px;
-  color: #303944;
-  font-size: 13px;
+  padding: 10px 16px;
+  border-radius: 8px;
   text-decoration: none;
-  white-space: nowrap;
-}
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid transparent;
 
-.foodie-action:hover {
-  color: #f47b20;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .foodie-action b {
-  color: #f47b20;
-  font-size: 12px;
+  background: #f47b20;
+  color: white;
+  border-radius: 50%;
+  min-width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
 }
 
-.foodie-login {
-  padding: 11px 17px;
-  border-radius: 9px;
+/* HOVER EFFECT */
+
+.foodie-action:hover {
+  background: #fff0e3;
+  color: #e76512;
+  border-color: #ffd2b1;
+  transform: translateY(-2px);
+}
+
+/* ACTIVE PAGE HIGHLIGHT */
+
+.foodie-action.active {
   background: #f47b20;
-  color: #fff;
-  font-size: 13px;
+  color: #ffffff;
+  border-color: #f47b20;
+  box-shadow: 0 4px 12px rgba(244, 123, 32, 0.25);
+}
+
+.foodie-action.active b {
+  background: #ffffff;
+  color: #f47b20;
+}
+
+.foodie-action.active:hover {
+  background: #dc650f;
+  color: #ffffff;
+}
+
+/* USER NAME */
+
+.foodie-user-name {
+  color: #333;
+  font-size: 14px;
   font-weight: 700;
-  text-decoration: none;
   white-space: nowrap;
 }
 
+/* LOGIN AND LOGOUT */
+
+.foodie-login {
+  border: none;
+  cursor: pointer;
+  background: #f47b20;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.foodie-login:hover {
+  background: #d85f0d;
+  color: white;
+}
+
+.foodie-login.active {
+  background: #c6530a;
+  box-shadow: 0 4px 12px rgba(244, 123, 32, 0.25);
+}
+
+/* CATEGORY BAR */
+
 .foodie-category-bar {
-  overflow-x: auto;
-  background: #202832;
-  scrollbar-width: thin;
+  width: 100%;
+  background: #fff7f0;
+  border-top: 1px solid #f5e6da;
+  border-bottom: 1px solid #f5e6da;
 }
 
 .foodie-category-inner {
-  width: min(100% - 40px, 1440px);
-  min-height: 53px;
-  margin: 0 auto;
+  max-width: 1400px;
+  margin: auto;
+  padding: 12px 4%;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  justify-content: center;
+  gap: 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.foodie-category-inner::-webkit-scrollbar {
+  display: none;
 }
 
 .foodie-category {
-  flex-shrink: 0;
-  padding: 10px 14px;
-  border-radius: 8px;
-  color: #f5f6f7;
-  font-size: 12px;
-  font-weight: 600;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 22px;
+  border-radius: 25px;
   text-decoration: none;
+  color: #444;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
   white-space: nowrap;
-  transition: background 0.2s ease;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
 }
 
-.foodie-category:hover,
+.foodie-category:hover {
+  background: #ffe4ce;
+  color: #e76512;
+  border-color: #ffd0ae;
+  transform: translateY(-2px);
+}
+
 .foodie-category.active {
   background: #f47b20;
-  color: #fff;
+  color: #ffffff;
+  border-color: #f47b20;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(244, 123, 32, 0.25);
 }
 
-@media (max-width: 1100px) {
+.foodie-category.active:hover {
+  background: #dc650f;
+  color: #ffffff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 992px) {
   .foodie-header-main {
     flex-wrap: wrap;
-    padding: 14px 0;
-    gap: 14px;
+    gap: 15px;
   }
 
   .foodie-search {
     order: 3;
+    max-width: 100%;
     flex-basis: 100%;
-    max-width: none;
   }
 
   .foodie-header-actions {
-    margin-left: auto;
+    gap: 8px;
   }
 
   .foodie-category-inner {
@@ -200,61 +289,45 @@
   }
 }
 
-@media (max-width: 600px) {
-  .foodie-header-main,
-  .foodie-category-inner {
-    width: calc(100% - 24px);
-  }
-
-  .foodie-brand {
-    gap: 7px;
+@media (max-width: 576px) {
+  .foodie-header-main {
+    padding: 12px 4%;
   }
 
   .foodie-logo-icon {
-    width: 40px;
-    height: 40px;
-    font-size: 23px;
+    font-size: 30px;
   }
 
   .foodie-brand-text strong {
-    font-size: 19px;
-  }
-
-  .foodie-brand-text small {
-    font-size: 9px;
-  }
-
-  .foodie-header-actions {
-    gap: 10px;
-  }
-
-  .foodie-action {
-    font-size: 0;
-  }
-
-  .foodie-action span {
     font-size: 20px;
   }
 
-  .foodie-action b {
-    font-size: 11px;
+  .foodie-header-actions {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .foodie-action {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .foodie-user-name {
+    font-size: 12px;
   }
 
   .foodie-login {
-    padding: 9px 11px;
+    padding: 8px 12px;
     font-size: 12px;
   }
 
-  .foodie-search {
-    height: 43px;
+  .foodie-category-inner {
+    padding: 10px 4%;
+    gap: 8px;
   }
 
-  .foodie-search input {
-    font-size: 12px;
-  }
-
-  .foodie-search button {
-    padding: 0 10px;
-    font-size: 12px;
+  .foodie-category {
+    padding: 9px 16px;
+    font-size: 13px;
   }
 }

@@ -1,0 +1,544 @@
+
+/* MAIN HOME PAGE */
+
+.foodie-home {
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 20px 4%;
+  color: #172334;
+  background: #fffdfb;
+}
+
+/* HERO BANNER */
+
+.foodie-hero {
+  min-height: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  border-radius: 18px;
+  padding: 35px 6%;
+  background: linear-gradient(110deg, #111820, #202b32 60%, #51301b);
+  color: white;
+  margin-bottom: 38px;
+}
+
+.foodie-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 55%;
+}
+
+.hero-small-title {
+  display: inline-block;
+  color: #ffb21c;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.foodie-hero-content h1 {
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 850;
+  line-height: 1.12;
+  margin: 0 0 14px;
+  color: #fff;
+}
+
+.foodie-hero-content h1 span {
+  display: block;
+  color: #ffae00;
+  font-style: italic;
+}
+
+.foodie-hero-content > p {
+  font-size: 16px;
+  color: #f1f1f1;
+  margin-bottom: 14px;
+}
+
+.hero-food-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+  font-size: 13px;
+  color: #eeeeee;
+}
+
+.hero-food-types span:not(:last-child)::after {
+  content: "•";
+  color: #ffad00;
+  margin-left: 12px;
+}
+
+.hero-order-btn,
+.bottom-banner-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  background: #ff7600;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 750;
+  transition: 0.25s;
+}
+
+.hero-order-btn:hover,
+.bottom-banner-button:hover {
+  background: #e65f00;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.hero-order-btn span {
+  font-size: 21px;
+}
+
+.foodie-hero-image {
+  width: 43%;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.foodie-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50% 0 0 50%;
+  mix-blend-mode: normal;
+}
+
+/* SECTION HEADINGS */
+
+.foodie-category-section,
+.foodie-trending-section {
+  margin-bottom: 38px;
+}
+
+.foodie-section-heading h2,
+.foodie-trending-heading h2 {
+  font-size: 25px;
+  font-weight: 850;
+  margin: 0 0 5px;
+}
+
+.foodie-section-heading h2 span,
+.foodie-trending-heading h2 span:not(.trending-fire) {
+  color: #ff6900;
+}
+
+.foodie-section-heading p,
+.foodie-trending-heading p {
+  color: #6b7280;
+  font-size: 13px;
+  margin: 0 0 17px;
+}
+
+/* CATEGORY CARDS */
+
+.foodie-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.foodie-category-card {
+  display: block;
+  overflow: hidden;
+  border-radius: 13px;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.foodie-category-card:hover {
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+.foodie-category-card.noodles {
+  background: #f6a900;
+}
+
+.foodie-category-card.rice {
+  background: #ed343b;
+}
+
+.foodie-category-card.manchurian {
+  background: #812d91;
+}
+
+.foodie-category-card.drinks {
+  background: #0799ac;
+}
+
+.category-image {
+  width: 100%;
+  height: 135px;
+  overflow: hidden;
+}
+
+.category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.foodie-category-card:hover .category-image img {
+  transform: scale(1.06);
+}
+
+.category-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 13px;
+  gap: 8px;
+}
+
+.category-bottom h3 {
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.category-bottom p {
+  font-size: 10px;
+  margin: 4px 0 0;
+  opacity: 0.9;
+}
+
+.category-arrow {
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* TRENDING SECTION */
+
+.foodie-trending-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.trending-fire {
+  margin-right: 8px;
+}
+
+.view-all-link {
+  color: #ff6900;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.view-all-link:hover {
+  color: #d95000;
+}
+
+.foodie-trending-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.trending-product-card {
+  background: #fff;
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  min-width: 0;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.trending-product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.12);
+}
+
+.trending-image-wrap {
+  width: 100%;
+  height: 145px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 9px;
+  background: #f3f3f3;
+}
+
+.trending-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.trending-wishlist {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: #5b6572;
+  font-size: 20px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.trending-wishlist.active {
+  color: #e91e42;
+}
+
+.trending-product-details {
+  padding: 10px 2px 1px;
+}
+
+.trending-product-name {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.trending-product-name h3 {
+  font-size: 14px;
+  font-weight: 750;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.food-type-indicator {
+  width: 13px;
+  height: 13px;
+  border: 1px solid;
+  padding: 2px;
+  flex-shrink: 0;
+}
+
+.food-type-indicator::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.food-type-indicator.veg {
+  border-color: #168b43;
+}
+
+.food-type-indicator.veg::after {
+  background: #168b43;
+}
+
+.food-type-indicator.non-veg {
+  border-color: #d92736;
+}
+
+.food-type-indicator.non-veg::after {
+  background: #d92736;
+}
+
+.trending-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #555;
+  margin-top: 8px;
+}
+
+.trending-rating span {
+  color: #f59e0b;
+  font-size: 16px;
+}
+
+.trending-rating small {
+  color: #929292;
+  margin-left: 4px;
+}
+
+.trending-price {
+  font-size: 16px;
+  font-weight: 850;
+  margin: 7px 0 10px;
+}
+
+.trending-add-button {
+  width: 100%;
+  background: #ff7000;
+  border: 0;
+  color: white;
+  padding: 10px 8px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.trending-add-button:hover {
+  background: #e45c00;
+}
+
+.no-trending-products {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+}
+
+/* BOTTOM PROMOTIONAL BANNER */
+
+.foodie-bottom-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 30px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  background: #fff0df;
+}
+
+.foodie-bottom-banner span {
+  color: #ff6900;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.foodie-bottom-banner h2 {
+  font-size: 21px;
+  font-weight: 850;
+  margin: 7px 0;
+}
+
+.foodie-bottom-banner p {
+  color: #666;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 992px) {
+  .foodie-category-grid,
+  .foodie-trending-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .foodie-hero {
+    padding: 30px;
+  }
+
+  .foodie-hero-image {
+    width: 40%;
+  }
+}
+
+@media (max-width: 600px) {
+  .foodie-home {
+    padding: 14px 4%;
+  }
+
+  .foodie-hero {
+    min-height: 390px;
+    padding: 25px 20px;
+    align-items: flex-start;
+  }
+
+  .foodie-hero-content {
+    width: 100%;
+  }
+
+  .foodie-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .foodie-hero-image {
+    position: absolute;
+    width: 48%;
+    height: 145px;
+    right: 0;
+    bottom: 12px;
+    opacity: 0.8;
+  }
+
+  .hero-food-types {
+    max-width: 80%;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .foodie-category-grid {
+    gap: 12px;
+  }
+
+  .category-image {
+    height: 105px;
+  }
+
+  .category-bottom {
+    padding: 10px;
+  }
+
+  .category-bottom h3 {
+    font-size: 12px;
+  }
+
+  .category-bottom p {
+    display: none;
+  }
+
+  .foodie-trending-grid {
+    gap: 12px;
+  }
+
+  .trending-product-card {
+    padding: 8px;
+  }
+
+  .trending-image-wrap {
+    height: 115px;
+  }
+
+  .trending-product-name h3 {
+    font-size: 12px;
+  }
+
+  .trending-rating small {
+    display: none;
+  }
+
+  .foodie-bottom-banner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px;
+  }
+}

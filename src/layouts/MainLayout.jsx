@@ -14,6 +14,7 @@ function MainLayout(props) {
 
       <main className="foodie-main-content">
         <Outlet context={props} />
+        
       </main>
 
       <Footer />
